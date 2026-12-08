@@ -92,23 +92,5 @@ URL="https://your-application.com"
 | Memory Usage | > 80% |
 | Disk Usage | > 80% |
 
-## Learning Outcomes
-
-- Linux system administration.
-- Bash scripting and automation.
-- Resource utilization monitoring.
-- HTTP status code validation.
-- Basic application health checks.
-- Process monitoring and troubleshooting.
-
-## Future Improvements
-
-- Automated monitoring using Cron jobs.
-- Email notifications for critical alerts.
-- Logging monitoring results to files.
-- Support for multiple application URLs.
-- Continuous monitoring with configurable intervals.
-
----
 
 **Author:** Anurag Sharma
